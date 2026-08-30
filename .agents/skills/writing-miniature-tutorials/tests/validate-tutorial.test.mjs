@@ -41,10 +41,6 @@ Mélanger :
 ## 4. Finitions
 
 Corriger les débordements avec **72.051 Black**.
-
-## 5. Socle
-
-Peindre la tranche avec **72.051 Black**.
 `;
 
 test('accepte un tutoriel conforme', () => {
@@ -70,6 +66,13 @@ test('refuse une peinture connue écrite sans sa référence', () => {
 test('refuse une structure de chapitres différente', () => {
     const paints = parsePaintingSet(paintingSet);
     const tutorial = validTutorial.replace('## 4. Finitions', '## 4. Détails');
+
+    assert.match(validateTutorial(tutorial, paints).join('\n'), /chapitres/);
+});
+
+test('refuse une section de socle dans un tutoriel de figurine', () => {
+    const paints = parsePaintingSet(paintingSet);
+    const tutorial = `${validTutorial}\n## 5. Socle\n\nPeindre la tranche avec **72.051 Black**.\n`;
 
     assert.match(validateTutorial(tutorial, paints).join('\n'), /chapitres/);
 });

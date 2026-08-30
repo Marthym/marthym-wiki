@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tutoriels de socles"
+  short_description: "Rédige le socle commun d'un projet de figurines"
+  default_prompt: "Utilise $writing-miniature-basing-tutorials pour créer le tutoriel de socle commun à mon projet."

@@ -1,6 +1,6 @@
 ---
 name: writing-miniature-tutorials
-description: Use when the user asks to create or update a miniature or figurine painting tutorial in this wiki, including paint recipes, project color schemes, basing, or an illustration of the expected result.
+description: Use when the user asks to create or update a miniature or figurine painting tutorial in this wiki, including paint recipes, project color schemes, or an illustration of the expected result.
 ---
 
 # Writing Miniature Painting Tutorials
@@ -60,14 +60,14 @@ Terminer par `### Recommandation`, choisir un seul schéma et justifier ce choix
 Donner priorité au schéma demandé par l'utilisateur, puis choisir l'un de ces modes d'après les pages existantes :
 
 - **Schéma commun :** conserver la même palette et introduire de légères variations de mélanges, d'usure ou d'accents.
-- **Palettes variées :** autoriser des schémas différents tout en conservant quelques marqueurs communs, comme les métaux, les cuirs, le traitement des ombres ou les socles.
+- **Palettes variées :** autoriser des schémas différents tout en conservant quelques marqueurs communs, comme les métaux, les cuirs ou le traitement des ombres.
 - **Thème commun :** laisser chaque figurine avoir son propre schéma tout en partageant une ambiance, une température, un niveau de saturation ou une histoire visuelle.
 
 Ne pas déduire qu'un schéma est commun à tout le projet à partir d'une seule page. Cela n'empêche pas de reprendre directement ce schéma lorsqu'il convient à la nouvelle figurine. Conserver seulement les marqueurs pertinents et laisser varier le reste. En l'absence d'indication claire, adopter le mode le moins contraignant compatible avec les tutoriels existants.
 
 ## Produits et mélanges
 
-- Utiliser exclusivement les peintures, encres, washes, pigments, médiums, vernis et produits de soclage présents dans le painting set.
+- Utiliser exclusivement les peintures, encres, washes, pigments, médiums et vernis présents dans le painting set.
 - Autoriser l'eau et les outils usuels comme le pinceau ou la palette; ne pas les traiter comme des produits de l'inventaire.
 - Écrire chaque produit, à chaque occurrence, sous la forme `**72.031 Camouflage Green**`. Ne jamais abréger le nom ni omettre la référence.
 - Créer une teinte absente uniquement par un mélange de produits disponibles. Dire clairement lorsqu'aucun mélange satisfaisant n'est possible.
@@ -113,7 +113,6 @@ Utiliser exactement ces titres de niveau 2, dans cet ordre :
 ## 2. Ombrage
 ## 3. Éclaircissements
 ## 4. Finitions
-## 5. Socle
 ```
 
 Dans chaque chapitre :
@@ -125,7 +124,7 @@ Dans chaque chapitre :
 - traiter les grandes zones avant les détails;
 - éviter de revenir plusieurs fois sur une même zone;
 - ajouter au bon endroit les conseils de geste, charge du pinceau, dilution, séchage et correction des erreurs;
-- couvrir toutes les zones visibles de la figurine et terminer les finitions avant le socle.
+- couvrir toutes les zones visibles de la figurine.
 
 ## Compatibilité Astro et Starlight
 
@@ -145,14 +144,14 @@ Avec des photos, **REQUIRED SUB-SKILL:** utiliser `imagegen` et :
 
 - employer les photos comme références de la sculpture et de l'équipement;
 - produire une seule image montrant la même figurine en pied, de face et de dos, côte à côte;
-- reproduire le schéma, les matériaux et le socle prévus;
+- reproduire le schéma et les matériaux prévus;
 - utiliser un éclairage neutre, un fond gris clair, sans texte ni filigrane;
 - convertir la sortie du générateur avec `sharp` en JPEG progressif de qualité 88;
 - enregistrer l'image dans `src/assets/figurines/<projet>/<slug>-reference.jpg` sans écraser un fichier existant;
 - présenter l'image à l'utilisateur et lui demander de confirmer explicitement le schéma;
 - si l'utilisateur demande un changement, mettre à jour le schéma, produire une nouvelle image sans écraser la précédente et recommencer cette validation;
 - ne rédiger le tutoriel qu'après cette confirmation;
-- ajouter ensuite l'image validée à la fin du chapitre `5. Socle` avec un chemin Markdown relatif.
+- ajouter ensuite l'image validée à la fin du chapitre `4. Finitions` avec un chemin Markdown relatif.
 
 ## Vérification
 

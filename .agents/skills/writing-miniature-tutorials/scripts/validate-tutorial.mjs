@@ -7,7 +7,6 @@ const REQUIRED_HEADINGS = [
     '2. Ombrage',
     '3. Éclaircissements',
     '4. Finitions',
-    '5. Socle',
 ];
 
 const SUMMARY_FIELDS = [

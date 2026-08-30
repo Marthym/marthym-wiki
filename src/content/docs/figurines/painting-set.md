@@ -141,3 +141,10 @@ tags: [leasure, painting, figurines]
 | 73.115 | Natural Iron Oxide |
 | 73.103 | Dark Yellow Ochre  |
 | 73.121 | Desert Dust        |
+
+## 🪏 Matériel Soclage
+
+| Ref.   | Nom                  |
+| ------ | -------------------- |
+| N/A    | Écorces de pins      |
+| N/A    | Bicarbonate de soude |

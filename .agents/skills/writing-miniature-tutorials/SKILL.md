@@ -13,9 +13,9 @@ Créer une page Markdown exploitable avec le matériel réel de l'utilisateur. T
 2. Obtenir le nom du projet, déduire le nom du tuto selon la demande, si aucun information n'est donnée sur le style, le déduire des autres tuto du projet.
 3. Lire le painting set au moment de la demande. Relever chaque couple référence/nom exact sans recopier cette liste dans le skill.
 4. Lire les pages `.md` du projet dans `src/content/docs/figurines/<projet>/`, puis choisir le degré de cohérence adapté.
-5. Concevoir exactement trois schémas avec les règles de théorie des couleurs ci-dessous.
-6. Afficher leur aperçu ANSI, recommander un schéma et attendre le choix de l'utilisateur. Si l'utilisateur délègue explicitement le choix, retenir la recommandation.
-7. Dès le schéma choisi, générer son illustration de rendu avant toute rédaction, la présenter à l'utilisateur et attendre sa revalidation explicite. Si l'utilisateur change d'avis, ajuster le schéma, régénérer l'illustration et la faire revalider.
+5. Déterminer le schéma à appliquer. Si le projet en possède déjà un qui convient à la figurine, le reprendre directement. Ne proposer de nouveaux schémas que si l'utilisateur le demande explicitement.
+6. Si l'utilisateur demande de nouveaux schémas, en concevoir exactement trois, afficher leur aperçu ANSI, en recommander un et attendre son choix. S'il délègue explicitement le choix, retenir la recommandation.
+7. Dès le schéma déterminé, générer son illustration de rendu avant toute rédaction, la présenter à l'utilisateur et attendre sa revalidation explicite. Si l'utilisateur change d'avis, ajuster le schéma, régénérer l'illustration et la faire revalider.
 8. Après validation du rendu seulement, créer `src/content/docs/figurines/<projet>/<figurine-en-kebab-case>.md`. Employer des minuscules ASCII et des tirets pour le projet et le fichier.
 9. Valider la page, corriger les erreurs, puis lancer le build.
 
@@ -30,7 +30,9 @@ Créer une page Markdown exploitable avec le matériel réel de l'utilisateur. T
 
 ## Choix du schéma
 
-Avant de créer la page ou l'illustration, proposer trois schémas distincts et réalisables avec le painting set. Pour chacun, fournir :
+Proposer trois nouveaux schémas distincts et réalisables avec le painting set uniquement si l'utilisateur le demande explicitement. Si un schéma adapté existe déjà dans le projet, le reprendre et passer directement à l'illustration de validation, sans proposer de variantes ni afficher d'aperçu ANSI.
+
+Lorsque de nouveaux schémas sont demandés, fournir pour chacun :
 
 - un nom court;
 - une couleur dominante;
@@ -43,7 +45,7 @@ Avant de créer la page ou l'illustration, proposer trois schémas distincts et 
 Estimer une valeur RGB `#RRGGBB` pour la dominante, la secondaire et l'accent de chaque schéma. Ces valeurs servent uniquement à l'aperçu écran et ne remplacent pas les références de peinture. Exécuter le renderer avec trois groupes de quatre arguments :
 
 ```bash
-node .agents/skills/writing-miniature-tutorials/scripts/render-color-schemes.mjs \
+asdf exec node .agents/skills/writing-miniature-tutorials/scripts/render-color-schemes.mjs \
   "Nom 1" "#dominante" "#secondaire" "#accent" \
   "Nom 2" "#dominante" "#secondaire" "#accent" \
   "Nom 3" "#dominante" "#secondaire" "#accent"
@@ -51,7 +53,7 @@ node .agents/skills/writing-miniature-tutorials/scripts/render-color-schemes.mjs
 
 Le cercle ANSI marque la dominante (`D`), la secondaire (`S`) et l'accent (`A`). Après chaque aperçu, afficher aussi les trois produits en texte pour les terminaux qui ne restituent pas les couleurs. Préciser que le rendu RGB reste approximatif.
 
-Terminer par `### Recommandation`, choisir un seul schéma et justifier ce choix par la théorie des couleurs, la lisibilité et la cohérence du projet. Attendre ensuite le choix de l'utilisateur. Ne créer aucun fichier de tutoriel et aucune illustration avant ce choix. Une fois le choix reçu, appliquer immédiatement le workflow d'illustration et de revalidation ci-dessous; ne pas commencer à rédiger la page entre-temps.
+Terminer par `### Recommandation`, choisir un seul schéma et justifier ce choix par la théorie des couleurs, la lisibilité et la cohérence du projet. Attendre ensuite le choix de l'utilisateur. Ne créer aucun fichier de tutoriel et aucune illustration avant ce choix. Une fois le choix reçu, appliquer immédiatement le workflow d'illustration et de revalidation ci-dessous; ne pas commencer à rédiger la page entre-temps. Cette attente s'applique seulement lorsque de nouveaux schémas ont été proposés.
 
 ## Cohérence du projet
 
@@ -61,7 +63,7 @@ Donner priorité au schéma demandé par l'utilisateur, puis choisir l'un de ces
 - **Palettes variées :** autoriser des schémas différents tout en conservant quelques marqueurs communs, comme les métaux, les cuirs, le traitement des ombres ou les socles.
 - **Thème commun :** laisser chaque figurine avoir son propre schéma tout en partageant une ambiance, une température, un niveau de saturation ou une histoire visuelle.
 
-Ne pas figer un projet à partir d'une seule page. Conserver seulement les marqueurs pertinents pour la nouvelle figurine et laisser varier le reste. En l'absence d'indication claire, adopter le mode le moins contraignant compatible avec les tutoriels existants.
+Ne pas déduire qu'un schéma est commun à tout le projet à partir d'une seule page. Cela n'empêche pas de reprendre directement ce schéma lorsqu'il convient à la nouvelle figurine. Conserver seulement les marqueurs pertinents et laisser varier le reste. En l'absence d'indication claire, adopter le mode le moins contraignant compatible avec les tutoriels existants.
 
 ## Produits et mélanges
 
@@ -135,7 +137,7 @@ Dans chaque chapitre :
 
 ## Illustration de validation
 
-L'illustration est la première production après le choix du schéma. Elle sert à faire valider le résultat visuel avant d'investir du temps dans la rédaction du tutoriel.
+L'illustration est la première production dès que le schéma est déterminé, qu'il soit repris d'un tutoriel existant, fourni par l'utilisateur ou choisi parmi de nouvelles propositions. Elle sert à faire valider le résultat visuel avant d'investir du temps dans la rédaction du tutoriel.
 
 Des photos de référence de la figurine sont indispensables. Sans photo, ne créer ni image, ni page, ni emplacement vide : demander les photos et attendre avant de poursuivre.
 
@@ -157,7 +159,7 @@ Avec des photos, **REQUIRED SUB-SKILL:** utiliser `imagegen` et :
 Depuis la racine du dépôt, exécuter :
 
 ```bash
-node .agents/skills/writing-miniature-tutorials/scripts/validate-tutorial.mjs \
+asdf exec node .agents/skills/writing-miniature-tutorials/scripts/validate-tutorial.mjs \
   src/content/docs/figurines/<projet>/<slug>.md
 npm run build
 ```

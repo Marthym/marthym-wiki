@@ -20,10 +20,10 @@ Le tutoriel se trouve toujours dans `src/content/docs/figurines/<projet>/socle-<
 
 1. Se placer à la racine qui contient `src/content/docs/figurines/painting-set.md`. Arrêter si ce fichier manque.
 2. Obtenir le nom du projet et employer des minuscules ASCII avec des tirets pour son dossier.
-3. Lire `socle-<projet>.md` s'il existe ainsi que les tutoriels de figurines du projet. Conserver le schéma existant sauf demande explicite de refonte.
+3. Lire `socle-<projet>.md` s'il existe ainsi que les tutoriels de figurines du projet. Utiliser le texte de ces tutoriels pour comprendre la palette des figurines, mais ignorer les socles visibles dans leurs aperçus. Conserver le schéma existant sauf demande explicite de refonte.
 4. Lire le painting set au moment de la demande et relever les références et noms exacts des produits disponibles.
-5. Définir un socle cohérent avec l'ambiance et les couleurs du projet. Demander les informations manquantes si le terrain ou les matériaux souhaités ne peuvent pas être déduits.
-6. Pour la partie soclage, créer ou mettre à jour uniquement `src/content/docs/figurines/<projet>/socle-<projet>.md`.
+5. Lors d'une création initiale ou d'une refonte, concevoir le socle à partir de zéro, sans reprendre la composition, le terrain ni les éléments des socles visibles dans les aperçus de figurines. Choisir ses couleurs pour contraster avec celles des figurines ou accompagner leurs accents afin de les mettre en valeur. Demander les informations manquantes si le terrain ou les matériaux souhaités ne peuvent pas être déduits.
+6. Pour la partie soclage, créer ou mettre à jour uniquement `src/content/docs/figurines/<projet>/socle-<projet>.md` et son aperçu demandé ci-dessous.
 7. Relire la page, corriger les erreurs, puis lancer le build.
 
 ## Produits et mélanges
@@ -33,6 +33,14 @@ Le tutoriel se trouve toujours dans `src/content/docs/figurines/<projet>/socle-<
 - Écrire chaque produit, à chaque occurrence, sous la forme `**72.031 Camouflage Green**`.
 - Pour chaque mélange, donner les proportions en parts dans la liste des produits placée sous le titre de niveau 3.
 - Dire clairement lorsqu'un effet demandé n'est pas réalisable avec l'inventaire disponible.
+
+## Aperçu du concept
+
+Générer avec `imagegen` un aperçu du socle seul, en vue strictement de dessus, puis l'enregistrer dans `src/assets/figurines/<projet>/socle-<projet>-vue-dessus.png`. Ne transmettre aucun aperçu de figurine comme image de référence : le concept visuel du socle doit partir de zéro.
+
+L'aperçu doit comporter des flèches pointant vers chaque type d'élément visible du socle. Le libellé de chaque flèche indique les références et noms exacts des produits du painting set appliqués à cet élément. Vérifier que les produits annotés correspondent au tutoriel et que les libellés sont lisibles.
+
+Insérer l'image dans `## 1. Concept et cohérence du projet`, après l'explication de la composition, avec un texte alternatif descriptif et un chemin relatif valide.
 
 ## Format de la page
 

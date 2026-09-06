@@ -1,0 +1,47 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+import SocialIcons from 'starlight-theme-nova/components/SocialIcons.astro'
+
+const { hasSidebar } = Astro.locals.starlightRoute
+---
+
+{
+  hasSidebar && (
+    <button
+      class="flex size-8 cursor-pointer rounded-md border-0 bg-transparent p-2 text-(--sl-color-text) transition hover:bg-gray-400/30 focus-visible:outline-offset-1 active:scale-90"
+      type="button"
+      aria-label="Masquer le menu latéral"
+      aria-pressed="false"
+      data-sidebar-toggle
+    >
+      <Icon name="bars" size="1rem" color="currentColor" />
+    </button>
+  )
+}
+<SocialIcons />
+
+<script>
+  const button = document.querySelector<HTMLElement>('[data-sidebar-toggle]')
+  button?.addEventListener('click', () => {
+    const hidden = document.documentElement.toggleAttribute(
+      'data-sidebar-hidden',
+    )
+    button.setAttribute('aria-pressed', String(hidden))
+    button.setAttribute(
+      'aria-label',
+      hidden ? 'Afficher le menu latéral' : 'Masquer le menu latéral',
+    )
+  })
+</script>
+
+<style>
+  @media (min-width: 48rem) {
+    :global(html[data-sidebar-hidden]) {
+      --sl-content-inline-start: 0rem;
+    }
+
+    :global(html[data-sidebar-hidden] #nova-sidebar-nav) {
+      display: none;
+    }
+  }
+</style>

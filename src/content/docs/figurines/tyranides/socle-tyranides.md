@@ -1,139 +1,166 @@
 ---
 title: "Socle du projet Tyranides"
-description: "Un estran extraterrestre sombre mêlant schiste fracturé, terre humide et mousse vert olive."
+description: "Un sol xéno ravagé fait de roche noire fissurée, de poussière orange et de biomasse rouge."
 tags: [leasure, painting, figurines, tuto]
 ---
 
-- **Style recherché :** rivage rocheux extraterrestre, sombre et humide
-- **Terrain :** schiste fracturé, terre irrégulière, petits graviers et mousse basse
-- **Couleurs dominantes :** noir-gris, brun sombre et vert olive
+- **Style recherché :** sol xéno ravagé, minéral et organique
+- **Terrain :** roche noire fracturée, gravier volcanique et veines de biomasse
+- **Couleurs dominantes :** noir-gris, blanc minéral, orange rouille et rouge sombre brillant
 - **Niveau de difficulté :** intermédiaire
-- **Temps estimé :** 45 à 90 minutes selon la taille du socle, hors séchage
+- **Temps estimé :** 2 à 3 heures selon la taille du socle, hors séchage
 
 ## 1. Concept et cohérence du projet
 
-Le sol sombre détache les chairs ivoire. La mousse vert olive accompagne le corail sans reprendre sa couleur, tandis que les arêtes gris froid restent en retrait des liserés turquoise de la carapace.
+Le socle oppose un terrain presque noir aux chairs ivoire des Tyranides. Les fissures blanc gris accrochent la lumière sans concurrencer les liserés turquoise de la carapace. La biomasse rouge reprend les tissus mous de la figurine, avec une finition brillante qui la sépare de la roche mate.
 
-Garde une composition asymétrique : quelques plaques de schiste forment les volumes principaux, la terre reste visible entre elles et la mousse occupe certains creux. Sur les petits socles, deux ou trois pierres suffisent.
+Répartis trois à cinq masses rocheuses de tailles différentes autour d'une veine organique principale. Fais passer quelques ramifications entre les pierres et garde du gravier visible. Les dépôts orange restent concentrés sur certaines faces pour éviter un socle uniforme.
 
-![Vue de dessus annotée du socle Tyranide](../../../../assets/figurines/tyranides/socle-tyranides-vue-dessus.png)
+![Vue de dessus annotée d'un socle tyranide en roche noire fissurée, traversé par une biomasse rouge et couvert de dépôts orange](../../../../assets/figurines/tyranides/socle-tyranides-vue-dessus.png)
 
 ## 2. Préparation
 
-### Composer le relief
+### Planifier la composition
 
 - **N/A Écorces de pins**
 - **AK9301 Small Flat Rocks**
 
-Casse de petites écailles d'écorce aux formes anguleuses et sélectionne quelques pierres plates. Pose la figurine à blanc, puis répartis les éléments sans former de couronne régulière. Laisse assez de place sous les pieds et évite les surplombs fragiles au bord du socle.
+Pose la figurine à blanc et marque l'emplacement de ses pieds. Casse les écorces en plaques anguleuses, puis mélange-les avec quelques pierres plates. Place les plus gros volumes hors du centre et oriente leurs cassures dans plusieurs directions.
 
-Fixe les éléments avec ta colle habituelle. Laisse sécher avant d'ajouter la texture. Si une pierre gêne la pose de la figurine, retire-la plutôt que de déplacer les pieds.
+Laisse un passage irrégulier pour la biomasse et assez de surface plane sous chaque pied. Vérifie la silhouette depuis le dessus et à hauteur de jeu avant de coller les rochers. Retire les fragments proches de la tranche ou ceux qui empêchent la figurine de reposer sans basculer.
+
+### Modeler la biomasse
+
+- **000490 Milliput Standard**
+
+Mélange les deux composants à parts égales jusqu'à obtenir une couleur uniforme. Avec les doigts humides, roule un cordon fin pour la veine principale et plusieurs fils plus courts pour ses ramifications.
+
+Presse le cordon contre le socle et fais-le passer entre les rochers. Aplatis certaines zones, joins les branches avec un outil humide et pique de petits pores sans percer la pâte. Les ramifications doivent varier en longueur et en épaisseur. Garde-les plus fines près de la tranche et sous les futurs pieds.
+
+Laisse durcir une nuit. Si une branche se décolle, fixe-la avec ta colle habituelle plutôt que d'ajouter de pâte sur une zone déjà dure.
 
 ## 3. Texture du terrain
 
-### Poser la terre
+### Poser la terre sombre
 
 - **26.219 Diorama FX Earth Texture**
 
-Étale une couche irrégulière entre les rochers avec un vieil outil. Fais remonter la texture contre leur base pour supprimer les jonctions nettes, mais conserve quelques zones basses. Évite la tranche et les emplacements des pieds.
+Étale la texture entre les rochers et autour de la biomasse avec un vieil outil. Fais-la remonter contre les volumes pour masquer les jonctions, sans recouvrir les pores ni les ramifications fines. Épargne la tranche et les emplacements des pieds.
 
-Laisse sécher à cœur. Si la texture se rétracte autour d'une pierre, comble la fente avec une seconde petite application.
+Laisse sécher à cœur. Comble les fentes de retrait avec une seconde petite application.
 
-### Ajouter les petits graviers
+### Ajouter le gravier volcanique
 
 - **26.317 Diorama FX Vulcan Black 0.1-2 mm**
 
-Dépose le gravier sur la texture encore fraîche, surtout au pied des plaques de schiste. Varie la densité et garde des plages de terre visibles. Presse les grains sans les enfouir, puis retire ceux qui débordent sur la tranche.
+Dépose le gravier sur la texture fraîche, surtout dans les creux et au pied des rochers. Varie sa densité et conserve quelques plaques de terre visibles. Presse les grains avec un outil humide, puis retire ceux qui touchent la biomasse ou dépassent du socle.
 
 ## 4. Couche de base
 
-### Peindre la terre sombre
+### Noircir le sol
 
-- **72.062 Earth** : 2 parts
 - **72.051 Black** : 1 part
 - Eau : 1 part
 
-Applique deux couches fines sur la terre et les graviers avec un pinceau chargé sans excès. Fais pénétrer le mélange entre les grains sans remplir le relief. Laisse sécher chaque couche et reprends les points clairs restés visibles.
+Passe deux couches fines sur la terre et le gravier avec un pinceau chargé sans excès. Fais pénétrer la peinture entre les grains sans remplir le relief. Laisse sécher chaque couche et reprends les points clairs.
 
-### Peindre le schiste
+### Peindre les rochers
 
 - **70.995 German Grey** : 1 part
+- **72.051 Black** : 1 part
 - Eau : 1 part
 
-Recouvre les écorces et les pierres en deux couches fines. Garde la peinture fluide dans les fissures pour ne pas lisser leur texture. Corrige les débordements sur la terre avec le mélange brun sombre précédent.
+Recouvre les écorces et les pierres en deux couches fines. Tire le mélange sur les reliefs et chasse les accumulations dans les fissures. Corrige les débordements avec **72.051 Black** après séchage.
+
+### Poser la couleur de la biomasse
+
+- **72.014 Warlord Purple** : 2 parts
+- **72.011 Gory Red** : 1 part
+- Eau : 1 part
+
+Applique deux couches sur les veines, les nodules et leurs ramifications. Garde les creux entre les branches plus violets en y déposant une couche plus fine. Si tu touches le terrain, attends le séchage avant de reprendre la zone avec **72.051 Black**.
 
 ## 5. Ombrage
 
-### Creuser la terre
+### Creuser le terrain
 
-- **Citadel Agrax Earthshade**
+- **72.051 Black** : 1 part
+- Eau : 3 parts
 
-Dépose le wash sur la terre avec un pinceau chargé, puis guide-le vers les zones basses. Éponge les flaques épaisses avec un pinceau propre. Laisse sécher sans toucher la surface.
+Dépose le mélange dans les creux des rochers, sous leurs surplombs et autour des grains. Guide-le avec la pointe du pinceau plutôt que de noyer le socle. Absorbe les flaques avec un pinceau propre, puis laisse sécher.
 
-### Renforcer les fissures du schiste
+### Donner du volume à la biomasse
 
-- **Citadel Nuln Oil**
+- **72.014 Warlord Purple** : 1 part
+- Eau : 2 parts
 
-Applique le wash dans les cassures, sous les surplombs et autour des pierres. Garde les surfaces supérieures grises. Si une auréole apparaît, estompe son bord avec un pinceau humide avant le séchage.
+Place ce jus sous la veine principale, entre les ramifications et autour des nodules. Garde le dessus rouge. Estompe toute auréole avec un pinceau humide avant qu'elle sèche.
 
 ## 6. Éclaircissements
 
-### Faire ressortir le schiste
+### Brosser la roche
 
 - **72.155 Carbon Grey**
 
-Essuie presque toute la peinture du pinceau, puis brosse les surfaces et les arêtes. Travaille dans plusieurs directions pour accrocher les cassures sans tracer de lignes uniformes.
+Essuie le pinceau sur un papier jusqu'à ce qu'il ne marque presque plus, puis brosse les faces et les arêtes. Change le sens du geste pour accrocher les cassures. Laisse le gravier plus sombre que les grandes plaques.
 
-### Marquer les arêtes exposées
+### Tracer les fissures minérales
 
-- **72.047 Wolf Grey**
-
-Avec un pinceau presque sec, effleure les angles supérieurs et quelques fissures. Réduis cet éclaircissement sur les petits cailloux afin que les grandes plaques restent les points forts du socle.
-
-### Réchauffer la terre
-
-- **72.062 Earth**
-
-Brosse la terre avec peu de peinture, en évitant les creux assombris. Garde le résultat discret autour des pieds et sous les rochers pour préserver l'aspect humide.
-
-## 7. Détails naturels
-
-### Installer la mousse olive
-
-- **26.312 Diorama FX Moss Green 0.1-2 mm**
-- **Citadel Athonian Camoshade** : 1 part
+- **70.993 White Grey** : 1 part
 - Eau : 1 part
 
-Place de petites touches de mousse dans quelques fissures protégées et au pied de deux ou trois pierres. Laisse des zones sans végétation et évite une répartition symétrique.
+Avec un pinceau fin peu chargé, trace des lignes brisées qui se divisent sur quelques faces rocheuses. Fais varier leur longueur et leur largeur. Ajoute deux ou trois petits éclats perpendiculaires, puis éclaircis les intersections avec une seconde passe.
 
-Après fixation et séchage, dépose le mélange de wash dilué sur la mousse avec la pointe du pinceau. Il assombrit le vert et lie la végétation au terrain. Absorbe tout excès avant qu'il ne coule sur les arêtes du schiste.
+Une fissure trop large se corrige avec **72.155 Carbon Grey**. Évite de quadriller toutes les pierres : deux grands réseaux et quelques traits isolés suffisent sur un socle moyen.
+
+### Éclaircir la biomasse
+
+- **72.011 Gory Red** : 1 part
+- Eau : 1 part
+
+Pose une ligne fine sur le sommet de la veine et quelques points sur les nodules. Interromps le trait aux jonctions et varie sa largeur pour garder un aspect organique. Reprends les transitions trop nettes avec **72.014 Warlord Purple** dilué avec deux parts d'eau.
+
+## 8. Pigments et intégration
+
+### Salir la roche en brun
+
+- **73.110 Burnt Umber**
+
+Prélève peu de pigment avec un vieux pinceau sec. Tapote-le dans les creux, autour du gravier et sur la base de quelques rochers. Souffle l'excédent loin de la biomasse. Le brun doit former des dépôts irréguliers, pas une couche continue.
+
+### Ajouter les dépôts orange
+
+- **73.115 Natural Iron Oxide**
+
+Dépose ce pigment au centre de certaines zones brunes et sur deux ou trois faces exposées. Utilise moins de poudre que pour l'étape précédente. Écrase-la dans la texture, puis balaie les bords avec un pinceau propre pour fondre le passage vers le noir.
+
+Retire une tache trop vive avec un pinceau humide et laisse sécher avant de remettre du pigment. Garde la biomasse et les fissures blanches propres.
 
 ## 9. Finitions
 
 ### Intégrer les pieds
 
 - **26.219 Diorama FX Earth Texture**
-- **72.062 Earth** : 2 parts
 - **72.051 Black** : 1 part
 - Eau : 1 part
 
-Après avoir fixé la figurine, comble les petits jours autour des pieds avec peu de texture. Ne recouvre pas les griffes ni les sabots. Après séchage, peins ces raccords avec le mélange brun sombre, puis reprends leur ombrage et leur brossage.
+Colle la figurine, puis comble les jours autour des pieds avec peu de texture. Ne couvre pas les griffes ni les sabots. Après séchage, peins les raccords en noir et reprends le brossage ou les pigments voisins.
+
+### Protéger les surfaces mates
+
+- **72.651 Matt Polyurethane Varnish**
+
+Applique une couche fine sur le sol et les rochers avec un pinceau peu chargé. Contourne la biomasse et les principaux dépôts de pigment, car le vernis atténuerait leur contraste. Retire toute accumulation dans les fissures avant le séchage.
+
+### Faire luire la biomasse
+
+- **69.701 Gloss Varnish**
+
+Dépose une couche régulière sur les veines et les nodules. Évite le terrain pour conserver la séparation entre l'organique brillant et la roche mate. Laisse durcir, puis ajoute une seconde touche sur les parties les plus épaisses si le brillant reste irrégulier.
 
 ### Peindre la tranche
 
 - **72.051 Black** : 1 part
 - Eau : 1 part
 
-Passe deux couches fines sur la tranche. Fais tourner le socle entre tes doigts et garde le pinceau parallèle au bord supérieur. Corrige les débordements sur le terrain avec la couleur voisine.
-
-### Protéger les surfaces minérales
-
-- **72.651 Matt Polyurethane Varnish**
-
-Après séchage complet, applique une couche fine sur la terre et les rochers. Évite de saturer la mousse, qui perdrait son volume. Laisse durcir le vernis avant de manipuler la figurine.
-
-### Ajouter l'humidité
-
-- **69.701 Gloss Varnish**
-
-Dépose quelques points de vernis brillant dans les creux les plus sombres de la terre et contre la base des rochers. Garde les plaques de schiste, la mousse et la tranche mates. Si une zone brille trop, absorbe le produit avant qu'il ne sèche.
+Passe deux couches fines sur la tranche. Garde le pinceau parallèle au bord supérieur et fais tourner le socle entre tes doigts. Corrige les débordements avec la couleur voisine après séchage.

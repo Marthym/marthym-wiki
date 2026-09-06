@@ -144,7 +144,19 @@ tags: [leasure, painting, figurines]
 
 ## 🪏 Matériel Soclage
 
-| Ref.   | Nom                  |
-| ------ | -------------------- |
-| N/A    | Écorces de pins      |
-| N/A    | Bicarbonate de soude |
+| Ref.       | Nom                              |
+| ---------- | -------------------------------- |
+| N/A        | Écorces de pins                  |
+| N/A        | Bicarbonate de soude             |
+| 26.219     | Diorama FX Earth Texture         |
+| 26.310     | Diorama FX Moss Green 2-5 mm     |
+| 26.312     | Diorama FX Moss Green 0.1-2 mm   |
+| 26.317     | Diorama FX Vulcan Black 0.1-2 mm |
+| 26.321     | Diorama FX Warm Orange 1-2 mm    |
+| AK9301     | Small Flat Rocks                 |
+| GGLP-BT    | Lazer plant Banana Tree          |
+| GGLP-DC    | Lazer plant Dumb Cane            |
+| GGSET-GM   | Green Meadow Set                 |
+| Noch 08214 | Streugras Zierrasen              |
+| Noch 08320 | Streugras Moorboden              |
+| 000490     | Milliput Standard                |

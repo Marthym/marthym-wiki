@@ -1,12 +1,12 @@
 ---
 title: "Barbgaunt"
-description: "Tutoriel pour peindre un Barbgaunt aux chairs ivoire, à la carapace bleu-noir et au canon organique corail."
+description: "Tutoriel pour peindre un Barbgaunt aux chairs ivoire, à la carapace bleu-noir et au canon rouge corail."
 tags: [leasure, painting, figurines, tuto]
 ---
 
-- **Style recherché :** organisme abyssal pâle dont le canon symbiotique reste lisible sans rompre le schéma du Prima Tyranide
+- **Style recherché :** organisme abyssal pâle, avec un contraste chaud-froid entre le canon rouge et la carapace bleu-noir
 - **Couleurs dominantes :** ivoire chaud et bleu-noir
-- **Couleurs d'accent :** rose corail et bleu-vert
+- **Couleurs d'accent :** rouge corail et cyan
 - **Niveau de difficulté :** intermédiaire
 - **Temps estimé :** 7 à 9 heures
 
@@ -25,17 +25,24 @@ Dilue avec environ 1 part d'eau pour 2 parts de peinture. Pose deux couches fine
 
 Applique deux couches fines sur les plaques de la tête, des épaules, du dos, des cheminées, des membres et de la coque supérieure du canon. Oriente tes coups de pinceau de la base vers la pointe de chaque plaque pour préparer les futures stries.
 
-### Plaques ventrales et intérieur du canon
+### Plaques ventrales et articulations
 
 - 2 parts de **72.100 Rosy Flesh**
 - 1 part de **72.014 Warlord Purple**
 
-Peins les plaques ventrales, les articulations, les évents et tous les volumes charnus visibles entre les côtes du canon. Travaille autour des structures ivoire avec la pointe du pinceau et conserve une séparation nette entre les deux organismes.
+Peins les plaques ventrales, les articulations et les replis visibles entre les zones ivoire. Travaille avec la pointe du pinceau pour conserver une séparation nette.
+
+### Tissus rouges du canon
+
+- 2 parts de **72.011 Gory Red**
+- 1 part de **72.014 Warlord Purple**
+
+Pose deux couches fines sur les membranes, les muscles et les alvéoles du canon. Garde les côtes et la pointe osseuse en ivoire. Le rouge saturé attire le regard vers l'arme sans concurrencer les arêtes cyan.
 
 ### Griffes, sabots et crochets
 
-- 2 parts de **72.014 Warlord Purple**
-- 1 part de **72.051 Black**
+- 3 parts de **72.051 Black**
+- 1 part de **70.898 Dark Sea Blue**
 
 Pose deux couches sur les sabots, les griffes, les mandibules sombres et les crochets du canon. Tire la peinture vers chaque pointe pour éviter une surépaisseur à leur base.
 
@@ -45,12 +52,18 @@ Pose deux couches sur les sabots, les griffes, les mandibules sombres et les cro
 
 Peins l'intérieur de la gueule et la langue en laissant les dents ivoire. Utilise la même teinte dans les ouvertures les plus profondes du canon, puis corrige les débordements avant l'ombrage.
 
-### Yeux et nodules organiques
+### Yeux et évents cyan
 
 - 2 parts de **72.024 Turquoise**
-- 1 part de **72.025 Foul Green**
+- 1 part de **72.095 Glacier Blue**
 
-Réserve cette teinte aux yeux et aux petits nodules sensoriels. Pose deux couches fines sans élargir ces points focaux sur les tissus voisins.
+Réserve cette teinte aux yeux, aux évents des cheminées et aux petits nodules sensoriels. Pose deux couches fines sans déborder sur la carapace.
+
+### Nodule orange du canon
+
+- **72.152 Heavy Orange**
+
+Peins le petit nodule latéral du canon en deux couches fines. Garde cet accent orange limité à cette zone.
 
 ## 2. Ombrage
 
@@ -72,11 +85,23 @@ Pose une petite quantité au fond des évents, sous la carapace et aux jonctions
 
 Passe le lavis entre les plaques et près de leur base. Guide-le dans les lignes des cheminées et sous les plaques du canon, tout en gardant les surfaces bleu-noir et les pointes perceptibles.
 
-### Plaques ventrales et intérieur du canon
+### Plaques ventrales et articulations
 
 - **Citadel Druchii Violet**
 
-Charge peu le pinceau et guide le lavis dans les séparations des plaques ventrales, les replis charnus et les alvéoles du canon. Absorbe l'excès avant séchage si une surface entière vire au violet sombre.
+Charge peu le pinceau et guide le lavis dans les séparations des plaques ventrales, les articulations et les replis de la peau. Absorbe l'excès avant séchage si une surface entière vire au violet sombre.
+
+### Tissus rouges du canon
+
+- **Citadel Druchii Violet**
+
+Dépose le lavis dans les creux des membranes et autour des alvéoles. Laisse les reliefs rouges visibles et absorbe toute accumulation sur les surfaces planes.
+
+### Nodule orange du canon
+
+- **Citadel Agrax Earthshade**
+
+Pose le lavis autour du nodule sans recouvrir son centre.
 
 ### Griffes, sabots et crochets
 
@@ -102,22 +127,29 @@ Trace une ligne fine sur le bord extérieur des plaques du corps, des cheminées
 
 ### Pointes bleu-vert
 
-- 1 part de **72.024 Turquoise**
-- 1 part de **72.025 Foul Green**
+- 2 parts de **72.024 Turquoise**
+- 1 part de **72.095 Glacier Blue**
 
 Renforce seulement les pointes tournées vers le haut et les arêtes les plus exposées du canon. Garde ces traits plus courts que l'éclaircissement précédent afin que la carapace reste bleu-noir.
 
-### Plaques ventrales et intérieur du canon
+### Plaques ventrales et articulations
 
 - 2 parts de **72.100 Rosy Flesh**
 - 1 part de **72.003 Pale Flesh**
 
-Peins le sommet des plaques ventrales, des muscles et des replis du canon. Trace des lignes brèves qui suivent les volumes et laisse le violet visible dans toutes les séparations.
+Peins le sommet des plaques ventrales, des articulations et des replis de la peau. Trace des lignes brèves qui suivent les volumes et laisse le violet visible dans les séparations.
+
+### Reliefs rouges du canon
+
+- 2 parts de **72.012 Scarlet Red**
+- 1 part de **72.003 Pale Flesh**
+
+Souligne les membranes, les muscles et le bord des alvéoles avec des traits fins. Garde le rouge sombre dans les creux pour séparer chaque volume.
 
 ### Griffes, sabots et crochets
 
-- 2 parts de **72.014 Warlord Purple**
-- 1 part de **72.100 Rosy Flesh**
+- 2 parts de **70.898 Dark Sea Blue**
+- 1 part de **72.024 Turquoise**
 
 Trace deux ou trois lignes depuis la moitié de chaque griffe vers sa pointe. Sur les grands crochets du canon, allonge les traits dans le sens de la lame et affine-les à leur extrémité.
 
@@ -127,18 +159,25 @@ Trace deux ou trois lignes depuis la moitié de chaque griffe vers sa pointe. Su
 
 Peins chaque dent avec le côté de la pointe du pinceau. Laisse une fine séparation sombre autour des gencives.
 
-### Nodules et yeux
+### Évents, nodules et yeux
 
-- 2 parts de **72.025 Foul Green**
+- 2 parts de **72.095 Glacier Blue**
 - 1 part de **72.001 Dead White**
 
-Pose un petit trait sur le bord inférieur des nodules et un point dans chaque œil. Ces touches doivent rester plus lumineuses que les arêtes bleu-vert.
+Pose un trait sur le bord inférieur des évents et des nodules, puis un point dans chaque œil. Ces touches restent plus lumineuses que les arêtes cyan.
+
+### Nodule orange du canon
+
+- 2 parts de **72.008 Orange Fire**
+- 1 part de **72.034 Bone White**
+
+Pose un point sur la partie la plus saillante du nodule.
 
 ## 4. Finitions
 
 ### Saturation des yeux
 
-- **72.104 Fluorescent Green**
+- **72.023 Electric Blue**
 
 Dilue avec 1 part d'eau et applique un glacis sur les yeux. Évite la peau autour pour conserver un point focal net.
 
@@ -161,23 +200,30 @@ Applique une couche fine sur toute la figurine une fois la peinture sèche. Évi
 
 Après séchage du vernis mat, dépose le brillant dans la gueule, sur la langue, les nodules et les tissus internes du canon. Garde la peau, les plaques ventrales et toutes les carapaces mates.
 
-### Terrain sombre
+### Terrain brun
+
+- 2 parts de **72.045 Charred Brown**
+- 1 part de **72.062 Earth**
+
+Peins le relief du socle en deux couches fines.
+
+### Tranche du socle
 
 - **72.051 Black**
 
-Peins le relief du socle et sa tranche en deux couches fines. Attends le séchage complet avant le brossage.
+Peins la tranche en deux couches fines après séchage du terrain.
 
 ### Premier brossage du socle
 
-- **70.995 German Grey**
+- **72.061 Khaki**
 
-Essuie le pinceau sur un papier jusqu'à ce qu'il ne laisse presque plus de trace, puis brosse le relief. Garde les creux noirs.
+Essuie le pinceau sur un papier jusqu'à ce qu'il ne laisse presque plus de trace, puis brosse la terre. Évite les pierres.
 
 ### Brossage final du socle
 
 - **70.993 White Grey**
 
-Avec un pinceau presque sec, effleure les pierres et le bord supérieur du relief. Cette lumière froide rappelle l'ivoire sans concurrencer le canon.
+Avec un pinceau presque sec, effleure les pierres. Cette lumière froide rappelle l'ivoire sans concurrencer le canon.
 
 ### Poussière légère
 
@@ -185,4 +231,4 @@ Avec un pinceau presque sec, effleure les pierres et le bord supérieur du relie
 
 Dépose peu de pigment autour des pieds et dans quelques creux. Évite la tranche noire du socle.
 
-![Référence du schéma du Barbgaunt](../../../../assets/figurines/tyranides/barbgaunt-reference-v6.jpg)
+![Référence du schéma du Barbgaunt](../../../../assets/figurines/tyranides/barbgaunt-reference-v9.jpg)

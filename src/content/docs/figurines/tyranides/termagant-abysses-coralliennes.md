@@ -56,19 +56,22 @@ Réserve cette teinte aux nodules de l'arme, aux yeux et à quelques petits orga
 
 ### Peau ivoire et arme
 
-- **Citadel Reikland Fleshshade**
+- 1 parts de **72.012 Scarlet Red**
+- 3 parts de **Citadel Lahmian Medium**
 
-Dilue avec 1 part d'eau. Dépose le lavis dans les séparations des plaques, autour des articulations et sous les volumes. Évite les surfaces planes. Retire les auréoles avec un pinceau propre et humide avant qu'elles sèchent.
+Faire un lavi ou un jus avec à placer dans les intersections des membres et sous-la carapace. 
 
-### Creux organiques profonds
+### Rougeur sur le haut des membres
 
-- **Citadel Druchii Violet**
+- 1 parts de **72.012 Scarlet Red**
+- 3 parts de **eau**
 
-Pose une petite quantité au fond des évents, sous la carapace et à la jonction entre la peau et les tissus mous. Laisse une partie de l'ombrage précédent visible pour conserver une transition chaude.
+Passer en couche successive de glassi et en insistant plus sur le haut pour obtenir le dégradé.
 
 ### Carapace
 
-- **Citadel Nuln Oil**
+- 1 part de **Citadel Nuln Oil**
+- 2 parts de **Citadel Lahmian Medium**
 
 Passe le lavis entre les plaques et près de leur base. Garde les pointes et les arêtes propres afin que le bleu-noir reste perceptible.
 

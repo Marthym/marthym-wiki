@@ -1,4 +1,8 @@
-# Inventaire — Armée Space Marines
+---
+title: "📋 Armée Space Marines"
+category: Figurines
+tags: [leasure, wargame, figurines, armies]
+---
 
 **Jeu :** Warhammer 40,000  
 **Édition :** V11  

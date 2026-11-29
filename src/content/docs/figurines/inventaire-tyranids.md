@@ -1,4 +1,8 @@
-# Inventaire — Armée Tyranides
+---
+title: "📋 Armée Tyranides"
+category: Figurines
+tags: [leasure, wargame, figurines, armies]
+---
 
 **Jeu :** Warhammer 40k
 **Édition :** V11

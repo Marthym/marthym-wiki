@@ -3,19 +3,19 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.42.0",
-    "astro": "7.3.2",
-    "sharp": "0.35.4",
+    "@astrojs/starlight": "0.43.2",
+    "astro": "7.4.13",
+    "sharp": "0.35.5",
     "starlight-theme-nova": "0.12.3"
   },
   "allowScripts": {
     "esbuild@0.28.1": true
-  }
+  },
+  "packageManager": "pnpm@12.14.0"
 }

@@ -96,19 +96,23 @@ Applique une couche fine, plus chargée près de la base. Laisse sécher la figu
 
 Reprends les surfaces tournées vers le haut et les bords des plaques. Garde l'ombrage visible dans les creux. Sur les bras et les jambes, trace de courtes lignes qui suivent la croissance de la chitine.
 
-### Arêtes principales de la carapace
+### Carapace
+
+#### Premier éclaircissement
 
 - 2 parts de **70.898 Dark Sea Blue**
 - 1 part de **72.024 Turquoise**
 
-Trace une ligne sur le bord extérieur de chaque plaque. Épaissis-la sur les pointes dirigées vers le haut et réduis-la dans les zones basses.
+On peut commencer avec juste le Dark Sea Blue un peu dilué sur les à plat de la carapace, attention de ne pas aller dans les creux sombres.
 
-### Pointes bleu-vert
+Puis un deuxième passage sur les bords moins large de la carapace avec le mélange DSB + Turquoise.
+
+#### Arêtes et lignage
 
 - 1 part de **72.024 Turquoise**
 - 1 part de **72.025 Foul Green**
 
-Ajoute quelques traits courts sur les pointes de la tête, du dos et de l'arme. Limite cet éclaircissement aux arêtes les plus exposées pour garder la carapace sombre.
+Ajoute quelques traits courts sur les pointes de la tête, du dos et de l'arme. Les traits se font au pinceau le plus fin et vont en s'atténuant du bord vers l'intérieur de la carapace. Ensuite trace les lignages sur toutes les arrêtes.
 
 ### Tissus mous
 

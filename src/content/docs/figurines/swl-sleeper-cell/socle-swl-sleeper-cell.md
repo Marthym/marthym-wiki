@@ -1,10 +1,8 @@
 ---
-title: "Socles – Terre sèche et herbes"
+title: "Socles - Terre sèche et herbes"
 category: Figurines
 tags: [painting, figurines, basing, grimdark]
 ---
-
-# Socles – Terre sèche et herbes
 
 ## Objectif
 

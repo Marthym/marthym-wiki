@@ -1,13 +1,13 @@
 node_modules:
-	npm ci
+	pnpm install --frozen-lockfile
 
 install: node_modules
 
 serve: install
-	npm run dev
+	pnpm run start
 
 build: install
-	npm run build
+	pnpm run build
 
 clean:
 	rm -rf node_modules .astro

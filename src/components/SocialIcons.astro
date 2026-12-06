@@ -36,8 +36,9 @@ const { hasSidebar } = Astro.locals.starlightRoute
 
 <style>
   @media (min-width: 48rem) {
-    :global(html[data-sidebar-hidden]) {
+    :global(html[data-has-sidebar][data-sidebar-hidden]) {
       --sl-content-inline-start: 0rem;
+      --sl-content-width: 100%;
     }
 
     :global(html[data-sidebar-hidden] #nova-sidebar-nav) {

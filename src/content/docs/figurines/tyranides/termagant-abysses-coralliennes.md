@@ -56,8 +56,10 @@ Réserve cette teinte aux nodules de l'arme, aux yeux et à quelques petits orga
 
 ### Peau ivoire et arme
 
-- 1 parts de **72.012 Scarlet Red**
-- 3 parts de **Citadel Lahmian Medium**
+- 3 parts de **72.014 Warlord Purple**
+- 1 part de **72.011 Gory Red**
+- 1 part de **72.086 Red (Ink)**
+- 5 parts de **Citadel Lahmian Medium**
 
 Faire un lavi ou un jus avec à placer dans les intersections des membres et sous-la carapace. 
 
